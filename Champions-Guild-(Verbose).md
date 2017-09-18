@@ -1,4 +1,4 @@
-# Authenticator Route (Verbose)
+# Champions Guild Authenticator Route (Verbose)
 
 ## Notes
 
@@ -208,7 +208,7 @@ The openness of the game means there are a huge number of backup strats availabl
 - **[Deathwarp]** on wizard with package, skull, chronicle.
     - **[Split]**
  
-### Lumbridge
+### Lumbridge II
 - Complete RG by using skull on coffin.
 - Chronicle teleport.
    
@@ -290,7 +290,7 @@ The openness of the game means there are a huge number of backup strats availabl
 - Turn in notes in basement.
 - Die to wizard.
    
-### Lumbridge
+### Lumbridge III
 - Run to Al Kharid palace to finish PAR.
     - **[Split]**
 - Deathwarp on Al Kharid palace guards.
